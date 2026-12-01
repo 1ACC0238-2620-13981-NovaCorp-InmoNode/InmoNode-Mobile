@@ -8,6 +8,9 @@
     <!-- Window behind the app in the dark theme (BackgroundDark in Compose). -->
     <color name="background_dark">#FF111411</color>
     <color name="logo_ink">#FF020202</color>
+    <!-- Background of the launcher icon: the dark variant of the isotype tells the field app apart from the buyer
+         portal (InmoNode-Flutter), which keeps the dark isotype on off-white of the style guide. -->
+    <color name="launcher_dark_green">#FF163A22</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
