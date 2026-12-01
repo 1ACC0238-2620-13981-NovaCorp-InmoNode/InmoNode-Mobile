@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Launcher icon for Android 7.x (no adaptive icons): the isotype on an off-white circle,
+<!-- Launcher icon for Android 7.x (no adaptive icons): the off-white isotype on a dark green circle,
      at the same size as inside the adaptive icon mask. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="48dp"
@@ -7,7 +7,7 @@
     android:viewportWidth="72"
     android:viewportHeight="72">
     <path
-        android:fillColor="@color/off_white"
+        android:fillColor="@color/launcher_dark_green"
         android:pathData="M36,0 A36,36 0 1,1 36,72 A36,36 0 1,1 36,0 Z" />
     <group
         android:scaleX="0.62"
@@ -29,17 +29,17 @@
         <path
             android:pathData="M15,61 L50,78.5 L85,61"
             android:strokeWidth="3.5"
-            android:strokeColor="#FF020202"
+            android:strokeColor="@color/off_white"
             android:strokeLineCap="round"
             android:strokeLineJoin="round" />
         <path
             android:pathData="M15,68.5 L50,86 L85,68.5"
             android:strokeWidth="3.5"
-            android:strokeColor="#FF020202"
+            android:strokeColor="@color/off_white"
             android:strokeLineCap="round"
             android:strokeLineJoin="round" />
         <path
-            android:fillColor="#FF020202"
+            android:fillColor="@color/off_white"
             android:fillType="evenOdd"
             android:pathData="M50,38 C46.5,32.5 41,27.5 41,20 A9,9 0 1,1 59,20 C59,27.5 53.5,32.5 50,38 Z M50,16.5 A3.5,3.5 0 1,0 50,23.5 A3.5,3.5 0 1,0 50,16.5 Z" />
     </group>
